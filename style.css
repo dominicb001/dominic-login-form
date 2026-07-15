@@ -1,0 +1,102 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(to right, rgb(145, 145, 226), rgb(8, 64, 154), rgb(45, 4, 83));
+}
+.container{
+    margin-top:50px ;
+    position: relative;
+    height: 540px;
+    width: 850px;
+    display: flex;
+    box-shadow: 0 2px 3px;
+}
+.left{
+    position: relative;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 50%;
+   text-align: center;
+   background: fixed rgb(88, 88, 230);
+   color: white;
+   
+}
+.icon:hover{
+    transform: scale(1.1);
+}
+button:hover{
+    transform: translate(7px);
+    transition-duration: 1s;
+}
+a{
+    text-decoration: none;
+}
+h1{
+    margin: 20px;
+    margin-left: 170px;
+}
+button{
+    margin: 10px;
+    height: 40px;
+    background: rgb(146, 146, 232);
+    color: white;
+
+}
+input{
+    margin: 10px;
+    height: 30px;
+    width: 350px;
+    margin-left: 60px;
+    outline: none;
+    padding: 0 20px 0 45px ;
+    border-radius: 9px;
+}
+.input-box i{
+    position: absolute;
+    left: 15px;
+    top: 35%;
+    transform: translateX(50px);
+    color: rgb(31, 11, 11);
+    font-size: 15px;
+    
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    margin: 15px;
+}
+.sign{
+    margin: 20px;
+    width: 300px;
+    height: 30px;
+    background-color: rgb(159, 159, 229);
+    border-radius: 6px;
+    margin-left: 80px;
+    text-decoration: solid;
+}
+.right{
+    background-color: white;
+    width: 600px;
+}
+h5{
+    padding:10px ;
+}
+.icon{
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    margin-left: 20px;
+    padding-left: 170px;
+}
+.end{
+    margin-left: 180px;
+    
+}
+
+.fa-brands:hover{
+    transform: translate(7px);
+    transition-duration: 1s;
+}
